@@ -1,5 +1,5 @@
-<!-- i hate this files to make models in sim, it feels clunky (skill issue ig) -->
 <?xml version="1.0"?>
+<!-- i hate this files to make models in sim, it feels clunky (skill issue ig) -->
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="quadruped">
   <xacro:property name="body_length" value="0.4"/>
   <xacro:property name="body_width" value="0.2"/>
